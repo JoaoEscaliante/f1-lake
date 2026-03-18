@@ -1,0 +1,8 @@
+.env
+*.env
+*.parquet
+.vscode/
+__pycache__/
+cache/
+data/
+img/
